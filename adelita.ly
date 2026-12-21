@@ -20,7 +20,7 @@ thema_melodie = {
 	e''8\( dis\) b2 |
 	d8\( c\) fis,2\2 |
 	c'8\( b\) dis,4\3 <a\4 dis\3 g\2> |
-	\grace { fis'16\2\( g\2\) } fis8\2 e\2 b e g b \glissando \grace { e } |
+	\grace { fis'16\2\( g\2\) } fis8\2 e b e g b \glissando \grace { e } |
 %5
 	e8\( dis\) b2 |
 	d8\( c\) fis,2\2 |
@@ -35,12 +35,12 @@ variation_melodie = {
 	gis4. b8 <cis,\3 e\2> fis\2 |
 	<b, e gis>8 b' \glissando \grace { e } e dis 
 		\grace { dis16\( e\) } dis8 cis |
-	\grace { cis16\( dis\) } cis8 b a\2 fis\2 dis\3 b\4 |
+	\grace { cis16\( dis\) } cis8 b a\2 fis\2 dis\3 b |
 %13
 	s4 <b e> <cis e> |
 	gis8 b\3 \glissando \grace { gis'8\3 } gis\3 dis\3
-		\grace { e16\3\( fis\3\) } e8.\3 ais,16\5 |
-	b8.\4 <a\4 cis\3>16 <gis\4 b\3>4 <a\4 dis\3> |
+		\grace { e16\3\( fis\3\) } e8.\3 ais,16\4 |
+	b8.\4 <a\4 cis\3>16 <gis\4 b\3>4 <a dis> |
 	<gis b e>2 s4 |
 %17
 }
@@ -57,7 +57,7 @@ variation_begleitung = {
 %9
 	s4 <gis\4 b\3 e\2> s | s <gis\4 b\3 e\2> s | s2. | s |
 %13
-	gis4.\4 b8\4 e,8 fis | s2. | s | s2 r4 |
+	gis4. b8 e,8 fis | s2. | s | s2 r4 |
 %17
 }
 
@@ -74,7 +74,7 @@ variation_bass = {
 	\key e \major
 	e2 a4 | e2 a4 | e2 <fis'\5 e'\3>4 | <b,\6 a'\4 dis\3>2 s4 |
 %13
-	e,2 a4 | e2 <c'\6 ais'\4>4 | b8\6 s s4 <b\6 fis'\5>4 | e e, s |
+	e,2 a4 | e2 <c'\6 ais'\4>4 | b8\6 s s4 <b\5 fis'\3>4 | e e, s |
 %17
 }
 
