@@ -24,8 +24,8 @@ thema_melodie = {
 %5
 	e8\( dis\) b2 |
 	d8\( c\) fis,2\2 |
-	c'8\( b\) dis,4\3 <a\4 dis\3 g\2> |
-	<g b e>2 s4 |
+	c'8\( b\) dis,4\3 <g\2 dis\3 a\4> \glissando \grace { e8\2 } |
+	<g, b e>2 s4 |
 %9
 }
 
@@ -74,7 +74,7 @@ variation_bass = {
 	\key e \major
 	e2 a4 | e2 a4 | e2 <fis'\5 e'\3>4 | <b,\6 a'\4 dis\3>2 s4 |
 %13
-	e,2 a4 | e2 <c'\6 ais'\4>4 | b8\6 s s4 <b\5 fis'\3>4 | e e, s |
+	e,2 a4 | e2 <c'\6 ais'\4>4 | b8\6 s s4 <b\5 fis'\4>4 | e e, s |
 %17
 }
 
